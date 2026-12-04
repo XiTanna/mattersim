@@ -16,9 +16,9 @@ Prerequisites
 Quick Start
 -----------
 
-For MatterTune ghost-target FEP-TI workflows, use the patched ML-IAP bridge
-setup in :doc:`lammps_ghost_target_fep_ti`. The standard MatterSim ML-IAP path
-below does not require that bridge extension.
+For alchemical FEP/TI simulations with fine-tuned models, see
+:doc:`lammps_ghost_target_fep_ti`, which requires a patched ML-IAP bridge. The
+standard workflow below runs on unmodified LAMMPS.
 
 **1. Export the model**
 
